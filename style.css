@@ -1,0 +1,11 @@
+#about{
+    display: flex;
+    font-family: cursive;
+    padding: 1%;
+    border-radius: 3%;
+
+}
+#about img{
+    height: 50vh;
+    width: auto;
+}
