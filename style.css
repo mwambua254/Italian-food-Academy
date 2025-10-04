@@ -1,0 +1,13 @@
+
+#nav ul{
+display: flex;
+    list-style: none;
+    padding: 1%;
+    justify-content: space-around;
+    text-decoration: none;
+    background-color: rgb(178, 237, 151);
+}
+#nav a{
+    text-decoration: none;
+    color: white;
+}
