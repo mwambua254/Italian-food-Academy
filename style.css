@@ -1,3 +1,8 @@
+footer
+#footer h4{
+    text-align: center;
+    background-color: rgb(233, 169, 51);
+    padding: 2%;
 
 #nav ul{
 display: flex;
