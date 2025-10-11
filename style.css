@@ -1,5 +1,78 @@
+
+#img1{
+    height: 90px;
+    width: 90px;
+    border-radius: 40%;
+
+}
+
 #footer h4{
     text-align: center;
     background-color: rgb(233, 169, 51);
     padding: 2%;
+}
+.header{
+    text-align: center;
+    background-color: rgb(236, 247, 111);
+    padding: 1%;
+    margin: 1%;
+    background-image: linear-gradient(rgba(247, 245, 245, 0.525),rgba(250, 250, 250, 0.434),rgba(253, 253, 253, 0.224));
+}
+#testimonials{
+    display: flex;
+    padding-right: 5%;
+    background-color: rgb(245, 245, 95);
+    background-image: linear-gradient(rgba(247, 245, 245, 0.525),rgba(250, 250, 250, 0.434),rgba(253, 253, 253, 0.224));
+}
+.testimonials1{
+    width: 300px;
+    height: 200px;
+    float: right;
+    margin-left: 3%;
+    background-color: rgb(245, 245, 95);
+    color: rgb(251, 49, 49);
+}
+.testimonials2{
+    width: 300px;
+    height: 200px;
+    float: right;
+    margin-left: 3%;
+    background-color: rgb(245, 245, 95);
+    color: rgb(251, 49, 49);
+}
+.testimonials3{
+    width: 300px;
+    height: 200px;
+    float: right;
+    margin-left: 3%;
+    background-color: rgb(245, 245, 95);
+    color: rgb(251, 49, 49);
+}
+.testimonials4{
+    width: 300px;
+    height: 200px;
+    float: right;
+    margin-left: 3%;
+    background-color: rgb(245, 245, 95);
+    color: rgb(251, 49, 49);
+}
+.img1{
+    height:90px ;
+    width: 90px;
+    border-radius: 50%;
+}
+.img2{
+    height:90px ;
+    width: 90px;
+    border-radius: 50%;
+}
+.img3{
+    height:90px ;
+    width: 90px;
+    border-radius: 50%;
+}
+.img4{
+    height:90px ;
+    width: 90px;
+    border-radius: 50%;
 }
