@@ -1,3 +1,4 @@
+ testimonial
 
 #img1{
     height: 90px;
@@ -6,10 +7,41 @@
 
 }
 
+
+ home
+#home{
+    display:flex;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 3%;
+    color: white;
+
+}
+#home{
+    background-image: url(https://images.pexels.com/photos/4553111/pexels-photo-4553111.jpeg);
+}
+#home h1{
+    color: orange;
+
+#about{
+    display: flex;
+    font-family: cursive;
+    padding: 3%;
+    text-align: center;
+    
+
+}
+#about img{
+    height: 50vh;
+    width: auto;
+    border-radius: 4%;
+}
+footer
+
 #footer h4{
     text-align: center;
     background-color: rgb(233, 169, 51);
     padding: 2%;
+ testimonial
 }
 .header{
     text-align: center;
@@ -76,3 +108,17 @@
     width: 90px;
     border-radius: 50%;
 }
+
+#nav ul{
+display: flex;
+    list-style: none;
+    padding: 1%;
+    justify-content: space-around;
+    text-decoration: none;
+    background-color: rgb(178, 237, 151);
+}
+#nav a{
+    text-decoration: none;
+    color: white;
+}
+
