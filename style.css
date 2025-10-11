@@ -1,3 +1,16 @@
+ home
+#home{
+    display:flex;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 3%;
+    color: white;
+
+}
+#home{
+    background-image: url(https://images.pexels.com/photos/4553111/pexels-photo-4553111.jpeg);
+}
+#home h1{
+    color: orange;
 
 #about{
     display: flex;
