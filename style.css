@@ -1,11 +1,13 @@
 #about{
     display: flex;
     font-family: cursive;
-    padding: 1%;
-    border-radius: 3%;
+    padding: 3%;
+    text-align: center;
+    
 
 }
 #about img{
     height: 50vh;
     width: auto;
+    border-radius: 4%;
 }
