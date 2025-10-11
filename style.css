@@ -1,3 +1,4 @@
+ home
 #home{
     display:flex;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -10,4 +11,35 @@
 }
 #home h1{
     color: orange;
+
+#about{
+    display: flex;
+    font-family: cursive;
+    padding: 3%;
+    text-align: center;
+    
+
+}
+#about img{
+    height: 50vh;
+    width: auto;
+    border-radius: 4%;
+}
+footer
+#footer h4{
+    text-align: center;
+    background-color: rgb(233, 169, 51);
+    padding: 2%;
+
+#nav ul{
+display: flex;
+    list-style: none;
+    padding: 1%;
+    justify-content: space-around;
+    text-decoration: none;
+    background-color: rgb(178, 237, 151);
+}
+#nav a{
+    text-decoration: none;
+    color: white;
 }
