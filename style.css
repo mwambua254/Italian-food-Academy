@@ -1,54 +1,43 @@
- testimonial
 
 #img1{
     height: 90px;
     width: 90px;
     border-radius: 40%;
-
 }
-
-
- home
 #home{
     display:flex;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     padding: 3%;
     color: white;
-
-}
-#home{
-    background-image: url(https://images.pexels.com/photos/4553111/pexels-photo-4553111.jpeg);
+    background-image: url("https://images.pexels.com/photos/4553111/pexels-photo-4553111.jpeg");
 }
 #home h1{
     color: orange;
-
+}
 #about{
- max-width: 1200px;
-        margin: 50px auto;
-        padding: 20px;
         text-align: center;
         font-family: 'Poppins', sans-serif ;
+        display: flex;
 }
 #about img{
-    height: 50vh;
+    height: 80vh;
     width: auto;
     border-radius: 4%; 
 }
 #courses{
     display: flex;
-    background-color: rgba(247, 198, 53, 0.916);
+    background-color: rgba(255, 249, 139, 0.699);
+    text-align: center;
+    margin-left: 3%;
 }
 .courses img{
   height: auto;
   width: 50vh;
 }
-footer
-
 #footer h4{
     text-align: center;
     background-color: rgb(233, 169, 51);
     padding: 2%;
- testimonial
 }
 .header{
     text-align: center;
@@ -122,10 +111,13 @@ display: flex;
     padding: 1%;
     justify-content: space-around;
     text-decoration: none;
-    background-color: rgb(178, 237, 151);
+    background-color: rgba(255, 249, 139, 0.699);
 }
 #nav a{
     text-decoration: none;
-    color: white;
+    color: rgb(255, 208, 0);
 }
+#about p{
 
+    
+}
