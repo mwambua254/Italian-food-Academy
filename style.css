@@ -23,17 +23,24 @@
     color: orange;
 
 #about{
-    display: flex;
-    font-family: cursive;
-    padding: 3%;
-    text-align: center;
-    
-
+ max-width: 1200px;
+        margin: 50px auto;
+        padding: 20px;
+        text-align: center;
+        font-family: 'Poppins', sans-serif ;
 }
 #about img{
     height: 50vh;
     width: auto;
-    border-radius: 4%;
+    border-radius: 4%; 
+}
+#courses{
+    display: flex;
+    background-color: rgba(247, 198, 53, 0.916);
+}
+.courses img{
+  height: auto;
+  width: 50vh;
 }
 footer
 
